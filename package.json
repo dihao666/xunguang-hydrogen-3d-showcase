@@ -1,0 +1,20 @@
+{
+  "name": "xunguang-hydrogen-3d-showcase",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "generate:assets": "node scripts/generate-assets.mjs",
+    "qa": "node scripts/qa.mjs"
+  },
+  "dependencies": {
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.61.0",
+    "vite": "^8.0.16"
+  }
+}
